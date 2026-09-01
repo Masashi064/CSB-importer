@@ -1,0 +1,1030 @@
+{
+  "source": "Manually transcribed from four supplied CSB 'Accidental Release Events' table images",
+  "schema_version": 1,
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "Accidental Release Events",
+      "columns": [
+        "number",
+        "incident_date",
+        "company",
+        "city",
+        "state",
+        "fatality",
+        "serious_injury",
+        "substantial_property_damage_musd"
+      ],
+      "rows": [
+        {
+          "number": 1,
+          "incident_date": "2020-04-10",
+          "company": "Valero Meraux Refinery",
+          "city": "Meraux",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 5.15
+        },
+        {
+          "number": 2,
+          "incident_date": "2020-04-11",
+          "company": "LACC",
+          "city": "Westlake",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 3,
+          "incident_date": "2020-07-24",
+          "company": "Wacker Polysilicon",
+          "city": "Charleston",
+          "state": "Tennessee",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 4,
+          "incident_date": "2020-12-03",
+          "company": "Formosa Plastics Corporation",
+          "city": "Point Comfort",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 5,
+          "incident_date": "2021-06-14",
+          "company": "Lubrizol Chemtool",
+          "city": "Rockton",
+          "state": "Illinois",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 380
+        },
+        {
+          "number": 6,
+          "incident_date": "2021-10-06",
+          "company": "ConocoPhillips",
+          "city": "Carlsbad",
+          "state": "New Mexico",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 7,
+          "incident_date": "2022-01-15",
+          "company": "Rubicon",
+          "city": "Geismar",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 8,
+          "incident_date": "2022-12-19",
+          "company": "Home Market Foods",
+          "city": "Norwood",
+          "state": "Massachusetts",
+          "fatality": 1,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 4
+        },
+        {
+          "number": 9,
+          "incident_date": "2022-12-24",
+          "company": "Suncor Energy",
+          "city": "Commerce City",
+          "state": "Colorado",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 40
+        },
+        {
+          "number": 10,
+          "incident_date": "2023-01-07",
+          "company": "Tyson Foods",
+          "city": "Perry",
+          "state": "Iowa",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 11,
+          "incident_date": "2023-01-17",
+          "company": "Dow St. Charles Operations",
+          "city": "Hahnville",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 12,
+          "incident_date": "2023-01-17",
+          "company": "Phillips 66 Refinery",
+          "city": "Borger",
+          "state": "Texas",
+          "fatality": 1,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 3.1
+        },
+        {
+          "number": 13,
+          "incident_date": "2023-01-19",
+          "company": "Georgia-Pacific",
+          "city": "Rincon",
+          "state": "Georgia",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 14,
+          "incident_date": "2023-01-21",
+          "company": "CITGO Petroleum Refinery",
+          "city": "Sulphur",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.5
+        },
+        {
+          "number": 15,
+          "incident_date": "2023-01-31",
+          "company": "Kinder Morgan Gas Plant",
+          "city": "Snyder",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 14
+        },
+        {
+          "number": 16,
+          "incident_date": "2023-02-11",
+          "company": "Kinder Morgan Crude Oil Production Facility",
+          "city": "Snyder",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.5
+        },
+        {
+          "number": 17,
+          "incident_date": "2023-02-21",
+          "company": "Georgia-Pacific",
+          "city": "La Mirada",
+          "state": "California",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 18,
+          "incident_date": "2023-02-23",
+          "company": "Pemex Refinery",
+          "city": "Deer Park",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 2.3
+        },
+        {
+          "number": 19,
+          "incident_date": "2023-02-24",
+          "company": "ConocoPhillips",
+          "city": "Watford",
+          "state": "North Dakota",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 20,
+          "incident_date": "2023-02-24",
+          "company": "Georgia-Pacific",
+          "city": "Alcolu",
+          "state": "South Carolina",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 21,
+          "incident_date": "2023-03-14",
+          "company": "Pemex Refinery",
+          "city": "Deer Park",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1
+        },
+        {
+          "number": 22,
+          "incident_date": "2023-03-29",
+          "company": "Domtar Paper Mill",
+          "city": "Hawesville",
+          "state": "Kentucky",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 23,
+          "incident_date": "2023-04-08",
+          "company": "Flint Hills Resources Refinery",
+          "city": "Rosemount",
+          "state": "Minnesota",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 2.235
+        },
+        {
+          "number": 24,
+          "incident_date": "2023-05-04",
+          "company": "Polycarbon Industries",
+          "city": "Newburyport",
+          "state": "Massachusetts",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 48
+        },
+        {
+          "number": 25,
+          "incident_date": "2023-06-22",
+          "company": "Darling Ingredients",
+          "city": "Wadesboro",
+          "state": "North Carolina",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 26,
+          "incident_date": "2023-09-05",
+          "company": "BASF TotalEnergies",
+          "city": "Port Arthur",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 194
+        }
+      ],
+      "summary": {
+        "fatality": 5,
+        "serious_injury": 17,
+        "substantial_property_damage_musd": 697
+      }
+    },
+    {
+      "volume": 2,
+      "title": "Accidental Release Events",
+      "columns": [
+        "number",
+        "incident_date",
+        "company",
+        "city",
+        "state",
+        "fatality",
+        "serious_injury",
+        "substantial_property_damage_musd"
+      ],
+      "rows": [
+        {
+          "number": 1,
+          "incident_date": "2020-05-10",
+          "company": "Cynaco",
+          "city": "Winnemucca",
+          "state": "Nevada",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 2,
+          "incident_date": "2020-10-01",
+          "company": "BASF",
+          "city": "Geismar",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 3,
+          "incident_date": "2021-02-15",
+          "company": "Chevron Phillips Chemical",
+          "city": "Port Arthur",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 5.8
+        },
+        {
+          "number": 4,
+          "incident_date": "2021-02-15",
+          "company": "Chevron Phillips Chemical",
+          "city": "Sweeny",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 2.5
+        },
+        {
+          "number": 5,
+          "incident_date": "2021-07-02",
+          "company": "Daikin",
+          "city": "Decatur",
+          "state": "Alabama",
+          "fatality": 2,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 6,
+          "incident_date": "2022-07-29",
+          "company": "W.S. Red Hancock",
+          "city": "Canton",
+          "state": "Mississippi",
+          "fatality": 1,
+          "serious_injury": 5,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 7,
+          "incident_date": "2022-08-19",
+          "company": "Valero",
+          "city": "Texas City",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 10
+        },
+        {
+          "number": 8,
+          "incident_date": "2022-09-22",
+          "company": "Rubicon",
+          "city": "Geismar",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 9,
+          "incident_date": "2022-10-11",
+          "company": "ExxonMobil (XTO Energy)",
+          "city": "Carlsbad",
+          "state": "New Mexico",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 10,
+          "incident_date": "2022-12-23",
+          "company": "Delek",
+          "city": "El Dorado",
+          "state": "Arkansas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 36
+        },
+        {
+          "number": 11,
+          "incident_date": "2023-01-21",
+          "company": "PBF Energy",
+          "city": "Chalmette",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 34.1
+        },
+        {
+          "number": 12,
+          "incident_date": "2023-02-03",
+          "company": "Dow",
+          "city": "Hahnville",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 4,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 13,
+          "incident_date": "2023-02-18",
+          "company": "Cleveland-Cliffs",
+          "city": "Warren",
+          "state": "Ohio",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1
+        },
+        {
+          "number": 14,
+          "incident_date": "2023-04-03",
+          "company": "IMTT",
+          "city": "St. Rose",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": 15
+        },
+        {
+          "number": 15,
+          "incident_date": "2023-05-04",
+          "company": "Marathon Petroleum",
+          "city": "Wilmington",
+          "state": "California",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 16,
+          "incident_date": "2023-05-15",
+          "company": "Marathon Petroleum",
+          "city": "Texas City",
+          "state": "Texas",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 829
+        },
+        {
+          "number": 17,
+          "incident_date": "2023-05-23",
+          "company": "CVR Energy",
+          "city": "Wynnewood",
+          "state": "Oklahoma",
+          "fatality": 1,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 8
+        },
+        {
+          "number": 18,
+          "incident_date": "2023-09-05",
+          "company": "SABIC",
+          "city": "Ottawa",
+          "state": "Illinois",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 19,
+          "incident_date": "2023-10-13",
+          "company": "Hornady",
+          "city": "Alda",
+          "state": "Nebraska",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 20,
+          "incident_date": "2023-12-29",
+          "company": "Tradebe",
+          "city": "Bridgeport",
+          "state": "Connecticut",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 6
+        },
+        {
+          "number": 21,
+          "incident_date": "2024-02-14",
+          "company": "Tronox",
+          "city": "Hamilton",
+          "state": "Mississippi",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 22,
+          "incident_date": "2024-03-17",
+          "company": "ExxonMobil",
+          "city": "Baytown",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 32
+        },
+        {
+          "number": 23,
+          "incident_date": "2024-05-29",
+          "company": "Western Sugar Cooperative",
+          "city": "Fort Morgan",
+          "state": "Colorado",
+          "fatality": 1,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 24,
+          "incident_date": "2024-07-12",
+          "company": "LyondellBasell",
+          "city": "Channelview",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 9.8
+        },
+        {
+          "number": 25,
+          "incident_date": "2024-08-29",
+          "company": "LyondellBasell",
+          "city": "Houston",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 16.8
+        }
+      ],
+      "summary": {
+        "fatality": 7,
+        "serious_injury": 23,
+        "substantial_property_damage_musd": 1006
+      }
+    },
+    {
+      "volume": 3,
+      "title": "Accidental Release Events",
+      "columns": [
+        "number",
+        "incident_date",
+        "company",
+        "city",
+        "state",
+        "fatality",
+        "serious_injury",
+        "substantial_property_damage_musd"
+      ],
+      "rows": [
+        {
+          "number": 1,
+          "incident_date": "2020-04-15",
+          "company": "Pixelle",
+          "city": "Jay",
+          "state": "Maine",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 350
+        },
+        {
+          "number": 2,
+          "incident_date": "2020-07-19",
+          "company": "Tyson Foods",
+          "city": "Enid",
+          "state": "Oklahoma",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 3,
+          "incident_date": "2020-08-18",
+          "company": "Chevron",
+          "city": "Pasadena",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 3.3
+        },
+        {
+          "number": 4,
+          "incident_date": "2020-09-10",
+          "company": "PBF Energy",
+          "city": "Delaware City",
+          "state": "Delaware",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.7
+        },
+        {
+          "number": 5,
+          "incident_date": "2020-09-19",
+          "company": "Silver Eagle",
+          "city": "Evanston",
+          "state": "Wyoming",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": 5.8
+        },
+        {
+          "number": 6,
+          "incident_date": "2020-11-20",
+          "company": "Tyson Foods",
+          "city": "Hutchinson",
+          "state": "Kansas",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 7,
+          "incident_date": "2021-05-05",
+          "company": "FutureFuel",
+          "city": "Batesville",
+          "state": "Arkansas",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 8,
+          "incident_date": "2021-11-23",
+          "company": "PBF Energy",
+          "city": "Oregon",
+          "state": "Ohio",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 50.3
+        },
+        {
+          "number": 9,
+          "incident_date": "2021-12-23",
+          "company": "ExxonMobil",
+          "city": "Baytown",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": 4,
+          "substantial_property_damage_musd": 107
+        },
+        {
+          "number": 10,
+          "incident_date": "2022-01-19",
+          "company": "Pilgrim's",
+          "city": "Canton",
+          "state": "Georgia",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 11,
+          "incident_date": "2022-01-21",
+          "company": "WR Meadows",
+          "city": "Hampshire",
+          "state": "Illinois",
+          "fatality": 1,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 3.5
+        },
+        {
+          "number": 12,
+          "incident_date": "2022-01-26",
+          "company": "Westlake",
+          "city": "Westlake",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 9.2
+        },
+        {
+          "number": 13,
+          "incident_date": "2022-01-31",
+          "company": "Eastman",
+          "city": "Kingsport",
+          "state": "Tennessee",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 25
+        },
+        {
+          "number": 14,
+          "incident_date": "2022-02-01",
+          "company": "Blues City Brewery",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "fatality": null,
+          "serious_injury": 3,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 15,
+          "incident_date": "2022-02-17",
+          "company": "Dyno Nobel",
+          "city": "Waggaman",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 128
+        },
+        {
+          "number": 16,
+          "incident_date": "2022-07-09",
+          "company": "ONEOK",
+          "city": "Medford",
+          "state": "Oklahoma",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 930
+        },
+        {
+          "number": 17,
+          "incident_date": "2022-08-24",
+          "company": "AdvanSix",
+          "city": "Chester",
+          "state": "Virginia",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 18,
+          "incident_date": "2022-12-24",
+          "company": "HF Sinclair",
+          "city": "Tulsa",
+          "state": "Oklahoma",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 2.9
+        },
+        {
+          "number": 19,
+          "incident_date": "2022-12-26",
+          "company": "SABIC",
+          "city": "Mt. Vernon",
+          "state": "Illinois",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 4.6
+        },
+        {
+          "number": 20,
+          "incident_date": "2023-03-16",
+          "company": "Hilmar Cheese",
+          "city": "Dalhart",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 21,
+          "incident_date": "2023-04-17",
+          "company": "Delek",
+          "city": "Tyler",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 22,
+          "incident_date": "2023-04-19",
+          "company": "Valero",
+          "city": "Port Arthur",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 2.3
+        },
+        {
+          "number": 23,
+          "incident_date": "2023-05-08",
+          "company": "Delek",
+          "city": "El Dorado",
+          "state": "Arkansas",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.27
+        },
+        {
+          "number": 24,
+          "incident_date": "2023-07-31",
+          "company": "CITGO",
+          "city": "Lemont",
+          "state": "Illinois",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 25,
+          "incident_date": "2023-08-13",
+          "company": "Southwestern Energy",
+          "city": "Ohio County",
+          "state": "West Virginia",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 26,
+          "incident_date": "2023-08-26",
+          "company": "Dow",
+          "city": "Texas City",
+          "state": "Texas",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 27,
+          "incident_date": "2024-03-13",
+          "company": "Sasol",
+          "city": "Westlake",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 187
+        },
+        {
+          "number": 28,
+          "incident_date": "2024-05-17",
+          "company": "Advantek",
+          "city": "Westhoff",
+          "state": "Texas",
+          "fatality": 1,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 6.94
+        },
+        {
+          "number": 29,
+          "incident_date": "2024-06-11",
+          "company": "Cornerstone",
+          "city": "Waggaman",
+          "state": "Louisiana",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 2.5
+        },
+        {
+          "number": 30,
+          "incident_date": "2025-01-16",
+          "company": "Georgia Pacific",
+          "city": "Monticello",
+          "state": "Mississippi",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        }
+      ],
+      "summary": {
+        "fatality": 2,
+        "serious_injury": 25,
+        "substantial_property_damage_musd": 1821
+      }
+    },
+    {
+      "volume": 4,
+      "title": "Accidental Release Events",
+      "columns": [
+        "number",
+        "incident_date",
+        "company",
+        "city",
+        "state",
+        "fatality",
+        "serious_injury",
+        "substantial_property_damage_musd"
+      ],
+      "rows": [
+        {
+          "number": 1,
+          "incident_date": "2020-07-16",
+          "company": "ArcelorMittal",
+          "city": "Burns Harbor",
+          "state": "IN",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 22
+        },
+        {
+          "number": 2,
+          "incident_date": "2020-11-29",
+          "company": "Eastman",
+          "city": "Kingsport",
+          "state": "TN",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.1
+        },
+        {
+          "number": 3,
+          "incident_date": "2021-03-22",
+          "company": "Phillips 66",
+          "city": "Wilmington",
+          "state": "CA",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 4,
+          "incident_date": "2021-12-20",
+          "company": "AdvanSix",
+          "city": "Chester",
+          "state": "VA",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 5,
+          "incident_date": "2022-02-14",
+          "company": "Diamond Green Diesel",
+          "city": "Norco",
+          "state": "LA",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 6,
+          "incident_date": "2022-02-21",
+          "company": "Marathon",
+          "city": "Garyville",
+          "state": "LA",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 54
+        },
+        {
+          "number": 7,
+          "incident_date": "2023-01-30",
+          "company": "Northrop Grumman",
+          "city": "Magna",
+          "state": "UT",
+          "fatality": 2,
+          "serious_injury": null,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 8,
+          "incident_date": "2023-02-06",
+          "company": "Atalco",
+          "city": "Gramercy",
+          "state": "LA",
+          "fatality": null,
+          "serious_injury": 2,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 9,
+          "incident_date": "2023-12-10",
+          "company": "SABIC",
+          "city": "Mt. Vernon",
+          "state": "IN",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 3.5
+        },
+        {
+          "number": 10,
+          "incident_date": "2024-02-22",
+          "company": "PBF Energy",
+          "city": "Chalmette",
+          "state": "LA",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 1.2
+        },
+        {
+          "number": 11,
+          "incident_date": "2024-10-08",
+          "company": "Formosa",
+          "city": "Baton Rouge",
+          "state": "LA",
+          "fatality": null,
+          "serious_injury": 4,
+          "substantial_property_damage_musd": null
+        },
+        {
+          "number": 12,
+          "incident_date": "2025-02-01",
+          "company": "PBF Energy",
+          "city": "Martinez",
+          "state": "CA",
+          "fatality": null,
+          "serious_injury": null,
+          "substantial_property_damage_musd": 924
+        },
+        {
+          "number": 13,
+          "incident_date": "2025-05-20",
+          "company": "Olin",
+          "city": "Freeport",
+          "state": "TX",
+          "fatality": null,
+          "serious_injury": 1,
+          "substantial_property_damage_musd": 23
+        }
+      ],
+      "summary": {
+        "fatality": 2,
+        "serious_injury": 10,
+        "substantial_property_damage_musd": 1029
+      }
+    }
+  ]
+}
