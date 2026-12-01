@@ -273,3 +273,43 @@ the Incident DB API remains compatible with the metadata representation.
     rest of the table (some cells produce no Tesseract candidate at any confidence level), most
     likely due to contrast/antialiasing at the header/body boundary. This can drop an entire
     incident row (Volume 3's row 1) rather than just one field.
+
+## Scheduled CSB investigation sync
+
+The website importer reads all pages of CSB's Current and Completed Investigations, including publications listed alongside accident investigations. It stores the detail text, incident and release dates, location, status, official source URL and report links. Final-report PDFs stay on CSB's site.
+
+On the Pi, use Python 3.10+ and run the following from the repository. This command only needs the lightweight website dependencies.
+
+```bash
+python3 -m venv .venv-csb
+.venv-csb/bin/pip install -r requirements-investigations.txt
+.venv-csb/bin/python src/sync_csb_investigations.py --dry-run
+```
+
+For database writes, first run [the migration](sql/sync_csb_investigation.sql) once in the Supabase SQL Editor. Set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in the repository's existing `.env` or in the process environment, then run:
+
+```bash
+.venv-csb/bin/python src/sync_csb_investigations.py
+```
+
+A daily cron example for a checkout at `$HOME/dev/CSB-importer` (03:15, Pi local time):
+
+```cron
+15 3 * * * cd "$HOME/dev/CSB-importer" && flock -n "$HOME/dev/CSB-importer/.csb-sync.lock" .venv-csb/bin/python src/sync_csb_investigations.py >> "$HOME/csb-investigations.log" 2>&1
+```
+
+- Each CSB investigation ID maps to one `public.incidents` row. The latest website fields live in `csb_investigation` (JSON). A completed observation replaces the complete current snapshot, including fields and links removed by CSB. An older run or a re-listed current case cannot reverse completion.
+- New cases also have a searchable one-page web document. Its source is the live CSB website. For PDF-backed incidents matched to the same investigation, the original PDF, page boundaries, loss figures and incident ID are preserved. Their website fields can be read from the same incident row.
+- The importer checks existing records for an identical source URL or corroborating title/company, date and city. Uncertain matches are logged with candidate incident UUIDs and left pending. After checking the sources, rerun with `--resolve 1234=INCIDENT_UUID` to link an existing row, or `--resolve 1234=new` to confirm a distinct case. Records without comparable dates, names or URLs may require reconciliation.
+- Each normal run refreshes current cases and new, promoted or visibly changed completed cases. Use `--refresh-completed` to pick up detail-only revisions to older completed cases. A failed detail fetch leaves the stored case intact, logs the source ID and gives a nonzero exit after the other cases finish. The next run retries pending work. Disappearing from a list never deletes a case.
+- The write RPC runs with the caller's privileges and is executable by the service role. The existing Incident DB viewer needs the web-source change to open CSB HTML records at their original URL.
+
+To inspect the result in Supabase:
+
+```sql
+select csb_investigation_id, title, csb_investigation->>'status' as status,
+       csb_investigation->>'release_date' as released, csb_investigation->>'source_url' as source
+from public.incidents
+where csb_investigation_id is not null
+order by csb_investigation_id desc;
+```
